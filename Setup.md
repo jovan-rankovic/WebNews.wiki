@@ -6,9 +6,8 @@ Tools needed to run and test this project:
 
 After you install the tools:
 1. Make a database named _WebNews_ in SQL Server Management Studio 17
-2. Open WebNews.sln in Visual Studio 2019
-3. Run `Update-Database` command in Package Manager Console
-4. Generate initial data by running console application
+2. Open _WebNews.sln_ in Visual Studio 2019
+3. Set dropdown lists, both above for the project and below in the Package Manager Console, to **EfDataAccess**
+4. Run `Update-Database` command in Package Manager Console
+4. Generate initial data by running the _Console_ application
 5. Run the apps and start testing with Postman, Insomnia or a web browser
-
-Have fun!
