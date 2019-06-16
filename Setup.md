@@ -17,5 +17,5 @@ After you install the tools:
 ***
 
 Useful tips:
-* To use the API, you need to generate a token at `/api/auth` by sending valid email and password from the body as **form-data** in your POST request
+* To use the API, you need to generate a token at `/api/auth` by sending valid email and password from the body as **form-data** in your POST request, and then put it in the header, named as **Auth**, for all other requests
 * To disable pagination, add `?pagenumber=0` to your GET request
